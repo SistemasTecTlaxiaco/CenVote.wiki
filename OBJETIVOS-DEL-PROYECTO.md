@@ -1,6 +1,6 @@
 ## Seguridad y Transparencia
 
-Para garantizar un sistema de votación seguro y transparente, se implementarán mecanismos criptográficos avanzados, tales como firmas digitales y cifrado, con el fin de proteger la privacidad y el anonimato de los votantes, asegurando al mismo tiempo la trazabilidad de los votos. A continuación, se describen los objetivos clave:
+Garantizar un sistema de votación seguro y transparente, donde se podrá implementar mecanismos avanzados, tales como firmas digitales y cifrado, con el fin de proteger la privacidad y el anonimato de los votantes, asegurando al mismo tiempo la trazabilidad de los votos. A continuación, se describen los objetivos clave:
 
 | **Objetivo**                                       | **Descripción**                                                                                         |
 |----------------------------------------------------|---------------------------------------------------------------------------------------------------------|
