@@ -44,7 +44,6 @@ Interacción con Contratos Inteligentes: Permite la ejecución de lógica empres
 
 - Transparencia y trazabilidad.
 - Seguridad mediante contratos inteligentes auditados.
-- Integración fluida con wallets Web 3.0.
 - Escalabilidad para manejar múltiples transacciones concurrentes.
 
 ## 3. Diagrama de clases
@@ -75,9 +74,10 @@ CU03 - Alta del Administrador
 **6.1 Tecnologías**
 
 - Blockchain: [e.g., Ethereum, ICP]
-- Lenguajes: Solidity para contratos inteligentes, Node.js o Python para backend.
-- Integración de Wallets: MetaMask, WalletConnect o Plug Wallet.
+- Lenguajes: Java para backend.
+
 **6.2 Restricciones**
+
 - Latencia de la red blockchain.
 - Costos por transacción (gas fees).
 - Auditorías de contratos inteligentes para mitigar vulnerabilidades.
