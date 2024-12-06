@@ -73,8 +73,17 @@ CU03 - Alta del Administrador
 
 **6.1 Tecnologías**
 
-- Blockchain: [e.g., Ethereum, ICP]
-- Lenguajes: Java para backend.
+**Blockchain**  
+- Blockchain pública: [e.g., Ethereum, ICP, Solana].  
+- Proporciona la base descentralizada para el registro inmutable de votos y la ejecución de contratos inteligentes.  
+
+**Lenguaje de Programación**  
+- **C#**: Utilizado como lenguaje principal para el backend del sistema, proporcionando escalabilidad y capacidad para integrarse con APIs y bibliotecas blockchain.  
+
+**Interacción con Blockchain**  
+- Bibliotecas y herramientas como **Web3**: Para interactuar con redes blockchain desde C#, gestionar transacciones, y conectar contratos inteligentes.  
+- Soporte para la ejecución y comunicación con contratos inteligentes desarrollados en **Solidity**.  
+
 
 **6.2 Restricciones**
 
