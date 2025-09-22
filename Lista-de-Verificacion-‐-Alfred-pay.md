@@ -1,11 +1,14 @@
-# Título: Lista de Verificación de Auditoría para el Proyecto *Alfred Pay*  
+# Lista de Verificación de Auditoría para el Proyecto *Alfred Pay*  
 ## Propósito: 
 Este documento sirve como guía para auditar el código, la documentación y la estrategia de negocio de Alfred Pay, asegurando que cumple con los estándares de calidad para un proyecto del ecosistema de Stellar, y que se mantiene alineado con los objetivos de la Stellar Community Fund (SCF).  
 
-**Estado de la Auditoría:**  
-- [x] En Progreso  
-- [ ] Completado  
-- [ ] Aprobado por el Revisor: [Pendiente]  
+### Estado de la Auditoría:
+
+ [x] En Progreso  
+ [ ] Completado  
+ [ ] Aprobado por el Revisor:
+Erik Israel Cuevas Hernandez
+ y Diego Cruz Cruz 
 
 ---
 
